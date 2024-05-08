@@ -14,9 +14,9 @@ A Hadoop cluster and Hive processing were used for all of the analysis in this r
 
 * Country: USA
 
-* Number of Files: 7
+* Number of Files: 5
 
-* Dataset size: 3.32 GB
+* Dataset size: 2.4 GB
 
 
 **Phases of Project**
