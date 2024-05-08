@@ -6,6 +6,9 @@
 
 A Hadoop cluster and Hive processing were used for all of the analysis in this repository. Analyzing spam and non-spam reviews in Hadoop involves utilizing its components like HDFS (Hadoop Distributed File System), MapReduce, and Apache Spark to handle, process, and extract insights from massive datasets.
 
+**Details about Dataset**
+
+
 **Phases of Project**
 
 
@@ -14,4 +17,11 @@ A Hadoop cluster and Hive processing were used for all of the analysis in this r
 1. Data Cleaning using HiveQL
 1. ETL Processing using HiveQL
 1. Data Analysis
-1. Data Visualization using Tanleau & Excel Power Map
+1. Data Visualization using Tableau & Excel Power Map
+
+
+**Documentation**
+
+Query_Scripts : 
+[Code_Tutorial.pdf](https://github.com/suneelsrikanta/Hadoop_Product_Reviews-Spam-Non-Spam-/files/15249760/Code_Tutorial.pdf)
+Project_PPT : 
