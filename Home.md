@@ -8,6 +8,16 @@ A Hadoop cluster and Hive processing were used for all of the analysis in this r
 
 **Details about Dataset**
 
+* Dataset name: Amazon Product Review ( Spam and Non-Spam )
+
+* Dataset source URL: https://www.kaggle.com/datasets/naveedhn/amazon-product-review-spam-and-non-spam
+
+* Country: USA
+
+* Number of Files: 7
+
+* Dataset size: 3.32 GB
+
 
 **Phases of Project**
 
