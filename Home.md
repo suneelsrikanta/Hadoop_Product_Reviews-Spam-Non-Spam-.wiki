@@ -24,4 +24,5 @@ A Hadoop cluster and Hive processing were used for all of the analysis in this r
 
 Query_Scripts : 
 [Code_Tutorial.pdf](https://github.com/suneelsrikanta/Hadoop_Product_Reviews-Spam-Non-Spam-/files/15249760/Code_Tutorial.pdf)
+
 Project_PPT : 
